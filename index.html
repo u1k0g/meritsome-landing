@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meritsome</title>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #050505;
+            color: #f1f1f1;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        
+        /* Hero Section */
+        .hero {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2rem;
+        }
+        
+        h1 {
+            font-weight: 800;
+            font-size: 3.5rem;
+            letter-spacing: -1.5px;
+            background: linear-gradient(90deg, #ffffff, #666666);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1.5rem;
+        }
+        
+        .lead-text {
+            font-size: 1.25rem;
+            color: #888888;
+            max-width: 600px;
+            font-weight: 300;
+            line-height: 1.6;
+        }
+
+        /* Footer Utilities */
+        .fs-8 { font-size: 0.85rem; }
+        .fs-10 { font-size: 0.75rem; }
+        
+        footer {
+            border-top: 1px solid #1a1a1a;
+            background-color: #0a0a0a;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Main Content -->
+    <main class="hero">
+        <h1>Meritsome Technologies Private Limited</h1>
+        <p class="lead-text">
+            We build intelligent technology for the modern workforce. 
+        </p>
+    </main>
+	
+	<footer id="welcomePageFooter">
+		<div class="d-flex justify-content-center my-2">
+			<div class="d-flex flex-column align-items-center">
+				<img id="footerLogo" loading="lazy" src="./assets/icons/logo-white.svg" alt="Meritsome Logo" class="img-fluid pb-2" style="width: 2rem;">
+				<small class="fs-10">&#169; Meritsome 2026</small>
+			</div>
+		</div>
+	</footer>
+</body>
+</html>
